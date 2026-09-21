@@ -1,0 +1,104 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #222;
+    transition: 0.3s;
+}
+/*Dark Theme*/
+body.dark{
+    background: #1d1f23;
+    color: #f5f5f5;
+}
+header{
+    background: #2878f0;
+    color: white;
+    padding: 18px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+header h1{
+    cursor: pointer;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+nav li {
+    cursor: pointer;
+    font-weight: bold;
+}
+nav li:hover {
+    text-decoration: underline;
+}
+.header-buttons button{
+    margin-left: 8px;
+    padding: 9px 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#themebtn{
+    background: #222;
+    color: white;
+}
+#cartbtn{
+    background: white;
+    color: #2878f0;
+}
+.hero{
+    text-align: center;
+    padding: 40px 20px;
+    background: white;
+}
+.dark .hero{
+    background: #292c32;
+}
+.hero h2{
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+.hero p{
+    margin-bottom: 20px;
+    color: #666;
+}
+.dark .hero p{
+    color: #ccc;
+}
+.search-box{
+    margin: 20px auto;
+    max-width: 600px;
+}
+#searchInput{
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #2878f0;
+    border-radius: 8px;
+    font-size: 16px;
+}
+.message{
+    min-height: 25px;
+    margin-top: 12px;
+    color: #2878f0;
+    font-weight: bold;
+}
+.products{
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+.productContainer{
+    text-align: center;
+    margin-bottom: 25px;
+}
+#productContainer{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
