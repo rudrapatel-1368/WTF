@@ -1,88 +1,150 @@
 <!DOCTYPE html>
-<html lang="eng">
-    <head>
-        <meta charset = "UTF-8">
-        <meta name  = "viewport" content = "width = device - width", initial - scale = 1.0>
-        <title>ShopEase Online Store</title>
-        <link rel = "stylesheet" href = "style4.css">
-        <script src="script3.js" defer></script>
-    </head>
-    <body>
-    <header>
-        <h1 id="storeTitle">ShopEase</h1>
-        <nav>
-            <ul id="navigation">
-                <li>Home</li>
-                <li>Products</li>
-                <li>Offers</li>
-                <li>Contact</li>
-            </ul>
-        </nav>
-        <div class="header-buttons">
-            <button id="themebtn">Dark Mode</button>
-            <button id="cartbtn">
-                Cart (<span id="cartCount">0</span>)
-            </button>
-        </div>
-    </header>
-    <!--Dynamic View-->
-    <div style="text-align: center; margin-top: 20px;">
-        <button id="menubtn">
-            + Show Menu
-        </button>
-        <ul id="menuItems">
-            <li>Electronics</li>
-            <li>Fashion</li>
-            <li>Home Appliances</li>
-            <li>Accessories</li>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase Online Store</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<header>
+    <h1 id="storeTitle">ShopEase </h1>
+    <nav>
+        <ul id="navigation">
+            <li> Home </li>
+            <li> Products</li>
+            <li> Offers</li>
+            <li> Contact</li>
         </ul>
+    </nav>
+    <div class="header-buttons">
+        <button id="themeBtn">Dark Mode</button>
+        <button id="cartBtn">
+            Cart (<span id="cartCount">0</span>)
+        </button>
     </div>
-    <!--Hero Section-->
-    <section class="hero">
-        <h2 id="welcomeText">
-            Welcome To ShopEase
-        </h2>
-        <p id="description">
-            Discover amazing products at affordable price
-        </p>
-        <div class="search-box">
-            <input 
+</header>
+<!-- Dynamic Menu -->
+<div style="text-align:center; margin-top:20px;">
+    <button id="menuBtn">
+        + Show Menu
+    </button>
+    <ul id="menuItems">
+        <li>Electronics</li>
+        <li>Fashion</li>
+        <li>Home Appliances</li>
+        <li>Accessories</li>
+    </ul>
+</div>
+<!-- Hero Section -->
+<section class="hero">
+    <h2 id="welcomeText">
+        Welcome to ShopEase
+    </h2>
+    <p id="description">
+        Discover amazing products at affordable prices.
+    </p>
+    <div class="search-box">
+        <input
             type="text"
             id="searchInput"
-            placeholder="Search Products...">
-            <div id="searchMessage" class="message"></div>
-        </div>
-    </section>
-    <section class="products">
-        <h2>Featured Products</h2>
+            placeholder="Search products..."
+        >
+        <div id="searchMessage" class="message"></div>
+    </div>
+</section>
+<!-- Products -->
+<section class="products">
+    <h2>Featured Products</h2>
+    <div id="productContainer">
         <div class="product-card">
-            <img src="https://images.unsplash.com/photo-1595341888016-a392ef81b7de?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fHNob2VzfGVufDB8fDB8fHww" 
-                alt="Running Shoes">
+            <img
+                src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
+                alt="Running Shoes"
+            >
             <h3>Running Shoes</h3>
-            <p class="price">$25</p>
-            <button class="addCart">Add to cart</button>
+            <p class="price">₹2,499</p>
+            <button class="addCart">
+                Add to Cart
+            </button>
         </div>
         <div class="product-card">
-            <img src="https://images.unsplash.com/photo-1624096104992-9b4fa3a279dd?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8c21hcnR3YXRjaHxlbnwwfHwwfHx8MA%3D%3D" 
-                alt="Smart Watch">
+            <img
+                src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
+                alt="Smart Watch"
+            >
             <h3>Smart Watch</h3>
-            <p class="price">$25</p>
-            <button class="addCart">Add to cart</button>
+            <p class="price">₹3,999</p>
+            <button class="addCart">
+                Add to Cart
+            </button>
         </div>
         <div class="product-card">
-            <img src="https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8aGVhZHBob25lc3xlbnwwfHwwfHx8MA%3D%3D" 
-                alt="Headphones">
-            <h3>HeadPhones</h3>
-            <p class="price">$25</p>
-            <button class="addCart">Add to cart</button>
+            <img
+                src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+                alt="Headphones"
+            >
+            <h3>Wireless Headphones</h3>
+            <p class="price">₹1,999</p>
+            <button class="addCart">
+                Add to Cart
+            </button>
         </div>
         <div class="product-card">
-            <img src="https://images.unsplash.com/photo-1787589003722-9b3b2716290e?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" 
-                alt="Smart Phone">
-            <h3>SmartPhone</h3>
-            <p class="price">$25</p>
-            <button class="addCart">Add to cart</button>
+            <img
+                src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500"
+                alt="Smartphone"
+            >
+            <h3>Smartphone</h3>
+            <p class="price">₹19,999</p>
+            <button class="addCart">
+                Add to Cart
+            </button>
         </div>
-    </section>
-    </body>
+    </div>
+</section>
+
+<!-- Contact / Feedback Form -->
+<section class="contact-section">
+    <h2>Customer Feedback</h2>
+    <form id="feedbackForm">
+        <label for="name">Name</label>
+        <input
+            type="text"
+            id="name"
+            placeholder="Enter your name"
+        >
+        <label for="email">Email</label>
+        <input
+            type="email"
+            id="email"
+            placeholder="Enter your email"
+        >
+        <label for="category">Product Category</label>
+        <select id="category">
+            <option value="">Select category</option>
+            <option value="electronics">Electronics</option>
+            <option value="fashion">Fashion</option>
+            <option value="accessories">Accessories</option>
+        </select>
+        <button type="submit">Submit Feedback</button>
+        <div id="formMessage"></div>
+    </form>
+</section>
+
+<!-- Image Preview -->
+<div id="imagePreview">
+    <span id="closePreview">
+        &times;
+    </span>
+    <img id="previewImage" src="" alt="Product Preview">
+</div>
+
+<footer>
+    <p>
+        © 2026 ShopEase Online Store | Interactive JavaScript Demo
+    </p>
+</footer>
+</body>
 </html>
