@@ -1,0 +1,247 @@
+/* ===== WanderGo Travels — vintage postcard style ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background-color: #f4ecd8;
+    color: #1d2b44;
+    line-height: 1.6;
+}
+
+/* ---------- Header ---------- */
+header {
+    background-color: #1d2b44;
+    color: #f4ecd8;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-bottom: 6px solid #c8553d;
+}
+
+header h1 {
+    font-size: 28px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+nav a {
+    color: #f4ecd8;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+nav a:hover {
+    color: #e9b44c;
+    text-decoration: underline;
+}
+
+/* ---------- Buttons (stamp style) ---------- */
+button {
+    font-family: Georgia, serif;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    background-color: #c8553d;
+    color: #f4ecd8;
+    border: 2px dashed #f4ecd8;
+    outline: 3px solid #c8553d;
+    padding: 10px 22px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #a8432e;
+    outline-color: #a8432e;
+}
+
+#themeBtn {
+    background-color: transparent;
+    border: 2px solid #e9b44c;
+    outline: none;
+    color: #e9b44c;
+}
+
+#themeBtn:hover {
+    background-color: #e9b44c;
+    color: #1d2b44;
+}
+
+/* ---------- Main ---------- */
+main {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+section {
+    background-color: #fffaf0;
+    border: 2px dashed #1d2b44;
+    padding: 30px;
+    margin-bottom: 40px;
+}
+
+section h2 {
+    font-size: 24px;
+    color: #c8553d;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-bottom: 2px solid #c8553d;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+/* ---------- Home / Hero ---------- */
+.hero {
+    text-align: center;
+    background-color: #2f6f73;
+    color: #fffaf0;
+    border: 8px double #fffaf0;
+    outline: 3px solid #2f6f73;
+    padding: 60px 30px;
+}
+
+.hero h2 {
+    color: #fffaf0;
+    font-size: 42px;
+    border-bottom: none;
+    text-transform: none;
+    letter-spacing: normal;
+}
+
+.hero button {
+    text-transform: none;
+    font-size: 17px;
+}
+
+#offer {
+    font-style: italic;
+    font-size: 20px;
+    color: #e9b44c;
+    margin-bottom: 25px;
+}
+
+#welcome {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+/* ---------- Packages ---------- */
+#loading {
+    font-style: italic;
+    color: #7a6a53;
+}
+
+#packageContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* every package card that script.js adds */
+#packageContainer div {
+    flex: 1 1 220px;
+    background-color: #f4ecd8;
+    border-left: 6px solid #c8553d;
+    padding: 18px;
+}
+
+#packageContainer h3 {
+    color: #1d2b44;
+    margin-bottom: 6px;
+}
+
+#error {
+    color: #c8553d;
+    font-weight: bold;
+}
+
+/* ---------- Preferences ---------- */
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+select {
+    font-family: Georgia, serif;
+    font-size: 15px;
+    padding: 8px;
+    width: 280px;
+    background-color: #fffaf0;
+    border: 2px solid #1d2b44;
+    color: #1d2b44;
+}
+
+#savedMessage {
+    margin-top: 15px;
+    color: #2f6f73;
+    font-weight: bold;
+}
+
+#sessionInfo {
+    color: #7a6a53;
+    font-size: 14px;
+}
+
+/* ---------- Footer ---------- */
+footer {
+    background-color: #1d2b44;
+    color: #f4ecd8;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    letter-spacing: 1px;
+    border-top: 6px solid #c8553d;
+}
+
+/* ---------- Dark theme (script.js adds class "dark" to body) ---------- */
+body.dark {
+    background-color: #12192a;
+    color: #f4ecd8;
+}
+
+body.dark section {
+    background-color: #1d2b44;
+    border-color: #e9b44c;
+}
+
+body.dark .hero {
+    background-color: #2f6f73;
+}
+
+body.dark #packageContainer div {
+    background-color: #12192a;
+}
+
+body.dark #packageContainer h3,
+body.dark select {
+    color: #f4ecd8;
+}
+
+body.dark select {
+    background-color: #12192a;
+    border-color: #e9b44c;
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    select {
+        width: 100%;
+    }
+}
