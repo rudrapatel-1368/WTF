@@ -1,0 +1,335 @@
+{
+    "discounts": [
+        {
+            "minDays": 26,
+            "percent": 10,
+            "label": "Monthly"
+        },
+        {
+            "minDays": 15,
+            "percent": 5,
+            "label": "Half-month"
+        }
+    ],
+    "messes": [
+        {
+            "id": "annapurna",
+            "name": "Shree Annapurna Mess",
+            "short": "Annapurna",
+            "type": "Mess",
+            "cuisine": "Gujarati thali",
+            "area": "Mota Bazaar, V.V. Nagar",
+            "tags": [
+                "Pure veg",
+                "Jain on request"
+            ],
+            "prices": {
+                "breakfast": 30,
+                "lunch": 75,
+                "dinner": 70
+            },
+            "timings": {
+                "breakfast": "8–10 AM",
+                "lunch": "12–2:30 PM",
+                "dinner": "7:30–10 PM"
+            },
+            "plans": [
+                {
+                    "id": "ann-lunch",
+                    "name": "Lunch only",
+                    "meals": [
+                        "lunch"
+                    ],
+                    "note": "Eat lunch at the mess and handle dinner yourself."
+                },
+                {
+                    "id": "ann-two",
+                    "name": "Two-time",
+                    "meals": [
+                        "lunch",
+                        "dinner"
+                    ],
+                    "note": "The usual hostel plan: lunch and dinner every day the mess is open."
+                },
+                {
+                    "id": "ann-full",
+                    "name": "Full board",
+                    "meals": [
+                        "breakfast",
+                        "lunch",
+                        "dinner"
+                    ],
+                    "note": "All three meals, so you never have to plan food."
+                }
+            ],
+            "menu": {
+                "Monday": {
+                    "breakfast": "Poha, sev, masala chai",
+                    "lunch": "Dal, bhaat, bhindi nu shaak, rotli, chaas",
+                    "dinner": "Khichdi, kadhi, bhakri, bataka nu shaak"
+                },
+                "Tuesday": {
+                    "breakfast": "Methi thepla, chhundo, chai",
+                    "lunch": "Tuver dal, rice, ringan bataka, rotli, salad",
+                    "dinner": "Sev tameta, bajra rotla, rice, papad"
+                },
+                "Wednesday": {
+                    "breakfast": "Upma, coconut chutney, chai",
+                    "lunch": "Gujarati kadhi, rice, chana, rotli, chaas",
+                    "dinner": "Dal fry, jeera rice, mix veg, rotli"
+                },
+                "Thursday": {
+                    "breakfast": "Methi na gota, chai",
+                    "lunch": "Dal, rice, undhiyu, puri, shrikhand",
+                    "dinner": "Vaghareli khichdi, kadhi, papad"
+                },
+                "Friday": {
+                    "breakfast": "Idli, sambhar, chutney",
+                    "lunch": "Dal, rice, kobi vatana, rotli, chaas",
+                    "dinner": "Pav bhaji, masala pulao"
+                },
+                "Saturday": {
+                    "breakfast": "Poha, jalebi",
+                    "lunch": "Mag ni dal, rice, dudhi chana, rotli",
+                    "dinner": "Handvo, dahi, green chutney"
+                },
+                "Sunday": {
+                    "breakfast": "Aloo paratha, curd",
+                    "lunch": "Sunday thali: puri, basundi, 2 shaak, dal, rice",
+                    "dinner": null
+                }
+            }
+        },
+        {
+            "id": "bas-rasoi",
+            "name": "Ba's Rasoi Tiffin",
+            "short": "Ba's Rasoi",
+            "type": "Tiffin",
+            "cuisine": "Home-style Gujarati",
+            "area": "Delivers to hostels across V.V. Nagar",
+            "tags": [
+                "Pure veg",
+                "Hostel delivery"
+            ],
+            "prices": {
+                "lunch": 70,
+                "dinner": 65
+            },
+            "timings": {
+                "lunch": "Delivered by 12:30 PM",
+                "dinner": "Delivered by 8 PM"
+            },
+            "plans": [
+                {
+                    "id": "ba-lunch",
+                    "name": "Lunch tiffin",
+                    "meals": [
+                        "lunch"
+                    ],
+                    "note": "A steel dabba delivered to your hostel gate before afternoon lectures."
+                },
+                {
+                    "id": "ba-dinner",
+                    "name": "Dinner tiffin",
+                    "meals": [
+                        "dinner"
+                    ],
+                    "note": "Home food in the evening, delivered to your hostel."
+                },
+                {
+                    "id": "ba-both",
+                    "name": "Both tiffins",
+                    "meals": [
+                        "lunch",
+                        "dinner"
+                    ],
+                    "note": "Two deliveries a day. The closest thing to eating at home."
+                }
+            ],
+            "menu": {
+                "Monday": {
+                    "lunch": "Dal, rice, kobi nu shaak, 4 rotli, salad",
+                    "dinner": "Bhakri, bataka nu shaak, khichdi"
+                },
+                "Tuesday": {
+                    "lunch": "Kadhi, rice, guvar nu shaak, 4 rotli",
+                    "dinner": "Thepla, dahi, chhundo"
+                },
+                "Wednesday": {
+                    "lunch": "Tuver dal, rice, tindora, 4 rotli",
+                    "dinner": "Dal dhokli"
+                },
+                "Thursday": {
+                    "lunch": "Dal, rice, ringan no oro, 4 rotli",
+                    "dinner": "Muthiya, khichdi, kadhi"
+                },
+                "Friday": {
+                    "lunch": "Chana masala, jeera rice, 4 rotli",
+                    "dinner": "Veg pulao, raita, papad"
+                },
+                "Saturday": {
+                    "lunch": "Mag, rice, dudhi nu shaak, 4 rotli",
+                    "dinner": "Handvo, chutney, dahi"
+                },
+                "Sunday": {
+                    "lunch": "Puri, shrikhand, bataka nu shaak, dal, rice",
+                    "dinner": null
+                }
+            }
+        },
+        {
+            "id": "rotiwala",
+            "name": "Rotiwala Mess",
+            "short": "Rotiwala",
+            "type": "Mess",
+            "cuisine": "North Indian",
+            "area": "Nana Bazaar, V.V. Nagar",
+            "tags": [
+                "Veg",
+                "Paneer twice a week"
+            ],
+            "prices": {
+                "breakfast": 35,
+                "lunch": 80,
+                "dinner": 85
+            },
+            "timings": {
+                "breakfast": "7:30–10 AM",
+                "lunch": "12–3 PM",
+                "dinner": "7–10:30 PM"
+            },
+            "plans": [
+                {
+                    "id": "roti-dinner",
+                    "name": "Dinner only",
+                    "meals": [
+                        "dinner"
+                    ],
+                    "note": "For students who eat lunch on campus at Changa."
+                },
+                {
+                    "id": "roti-two",
+                    "name": "Two-time",
+                    "meals": [
+                        "lunch",
+                        "dinner"
+                    ],
+                    "note": "Lunch and dinner, with paneer on Tuesday and Friday nights."
+                },
+                {
+                    "id": "roti-full",
+                    "name": "Full board",
+                    "meals": [
+                        "breakfast",
+                        "lunch",
+                        "dinner"
+                    ],
+                    "note": "Parathas in the morning plus both main meals."
+                }
+            ],
+            "menu": {
+                "Monday": {
+                    "breakfast": "Aloo paratha, curd",
+                    "lunch": "Dal tadka, jeera rice, aloo gobi, 3 roti",
+                    "dinner": "Rajma chawal, roti, salad"
+                },
+                "Tuesday": {
+                    "breakfast": "Poha, chai",
+                    "lunch": "Chole, rice, bhindi masala, 3 roti",
+                    "dinner": "Paneer butter masala, dal, roti"
+                },
+                "Wednesday": {
+                    "breakfast": "Gobi paratha, pickle",
+                    "lunch": "Kadhi pakoda, rice, mix veg, 3 roti",
+                    "dinner": "Dal makhani, jeera rice, roti"
+                },
+                "Thursday": {
+                    "breakfast": "Besan chilla, chutney",
+                    "lunch": "Rajma, rice, aloo methi, 3 roti",
+                    "dinner": "Veg biryani, raita"
+                },
+                "Friday": {
+                    "breakfast": "Puri bhaji",
+                    "lunch": "Dal, rice, matar mushroom, 3 roti",
+                    "dinner": "Kadai paneer, dal fry, roti"
+                },
+                "Saturday": {
+                    "breakfast": "Upma, chai",
+                    "lunch": "Chana dal, rice, baingan bharta, 3 roti",
+                    "dinner": "Chole kulche"
+                },
+                "Sunday": {
+                    "breakfast": "Paneer paratha, curd",
+                    "lunch": "Chole bhature, lassi",
+                    "dinner": "Dal khichdi, papad"
+                }
+            }
+        },
+        {
+            "id": "sattvik",
+            "name": "Sattvik Bhojanalay",
+            "short": "Sattvik",
+            "type": "Mess",
+            "cuisine": "Jain & satvik",
+            "area": "Near CSPIT, Changa",
+            "tags": [
+                "Pure Jain",
+                "No onion & garlic"
+            ],
+            "prices": {
+                "breakfast": 25,
+                "lunch": 60
+            },
+            "timings": {
+                "breakfast": "7:30–9 AM",
+                "lunch": "11:30 AM–2 PM"
+            },
+            "plans": [
+                {
+                    "id": "sat-lunch",
+                    "name": "Lunch only",
+                    "meals": [
+                        "lunch"
+                    ],
+                    "note": "Eat on campus between lectures, a short walk from CSPIT."
+                },
+                {
+                    "id": "sat-bl",
+                    "name": "Breakfast + Lunch",
+                    "meals": [
+                        "breakfast",
+                        "lunch"
+                    ],
+                    "note": "For 8 AM lectures: breakfast before class and lunch after."
+                }
+            ],
+            "menu": {
+                "Monday": {
+                    "breakfast": "Jain poha, chai",
+                    "lunch": "Dal, rice, kobi nu shaak, rotli, chaas"
+                },
+                "Tuesday": {
+                    "breakfast": "Khakhra, chai",
+                    "lunch": "Kadhi, rice, chana, rotli"
+                },
+                "Wednesday": {
+                    "breakfast": "Idli, coconut chutney",
+                    "lunch": "Tuver dal, rice, tindora, rotli"
+                },
+                "Thursday": {
+                    "breakfast": "Methi thepla, curd",
+                    "lunch": "Mag, rice, dudhi nu shaak, rotli, chaas"
+                },
+                "Friday": {
+                    "breakfast": "Upma, chai",
+                    "lunch": "Dal dhokli, rice, papad"
+                },
+                "Saturday": {
+                    "breakfast": "Khaman, chutney",
+                    "lunch": "Dal, rice, val nu shaak, rotli"
+                },
+                "Sunday": null
+            }
+        }
+    ]
+}
