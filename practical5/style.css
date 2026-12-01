@@ -1,0 +1,105 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+body {
+    margin: 0;
+    padding: 40px 20px;
+    background: #e9f3f2;
+    color: #17302f;
+}
+.container {
+    max-width: 680px;
+    margin: auto;
+    background: white;
+    padding: 30px 36px;
+    border-radius: 10px;
+    border-top: 6px solid #0f766e;
+    box-shadow: 0 6px 20px rgba(15, 118, 110, 0.10);
+}
+h1 {
+    text-align: center;
+    color: #0f766e;
+    font-size: 40px;
+    margin: 0;
+}
+h2 {
+    text-align: center;
+    color: #5b7272;
+    font-size: 17px;
+    font-weight: normal;
+    margin: 5px 0 30px;
+}
+.form-group {
+    margin-bottom: 18px;
+}
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    font-size: 14px;
+}
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cddcda;
+    border-radius: 6px;
+    font-size: 15px;
+}
+input:hover,
+select:hover,
+textarea:hover {
+    border: 1px solid #0f766e;
+}
+.radio-group,
+.checkbox-group {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.radio-group label,
+.checkbox-group label {
+    font-weight: normal;
+    cursor: pointer;
+}
+.radio-group label:hover,
+.checkbox-group label:hover {
+    color: #0f766e;
+}
+.radio-group input,
+.checkbox-group input {
+    width: auto;
+}
+.error {
+    color: #c62828;
+    font-size: 13px;
+    margin-top: 5px;
+    display: block;
+}
+.success-message {
+    color: #0f766e;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+}
+button {
+    width: 100%;
+    padding: 13px;
+    background: #0f766e;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover {
+    background: #115e59;
+}
+.strength {
+    font-size: 13px;
+    margin-top: 5px;
+    font-weight: bold;
+}

@@ -460,7 +460,7 @@ document.getElementById("signupForm").addEventListener("submit", function (event
 
     const mess = getMess(selectedMess);
     if (getChosenMeals(mess).length === 0) {
-        document.getElementById("nameError").textContent = "Pick at least one meal in the bill section first.";
+        document.getElementById("mealError").textContent = "Pick at least one meal in the bill section first.";
         isValid = false;
     }
 

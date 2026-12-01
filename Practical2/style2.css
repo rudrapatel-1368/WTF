@@ -1,176 +1,136 @@
+body {
+    margin: 0;
+    background-color: #f4f6fb;
+    color: #26324d;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
 
-    .header{
-        background:darkblue;
-        color:cornsilk;
-        text-align: center;
+.header {
+    background: #1b3a8a;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.header h1 {
+    font-family: Consolas, 'Courier New', monospace;
+    font-size: 44px;
+    margin: 0;
+}
+
+.header p {
+    color: #c8d3f0;
+    margin: 8px 0 0;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style: none;
+    background: white;
+    margin: 0;
+    padding: 0;
+    border-bottom: 3px solid #f2a33a;
+}
+
+.menu li {
+    margin: 15px 20px;
+}
+
+.menu a {
+    color: #1b3a8a;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #f2a33a;
+}
+
+nav ul li a {
+    font-size: 17px;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 40px 8%;
+    background: white;
+}
+
+.hero img {
+    width: 40%;
+    border-radius: 8px;
+}
+
+.hero div {
+    flex: 1;
+}
+
+.st {
+    color: #1b3a8a;
+    font-size: 30px;
+}
+
+.grid_container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 20px 8%;
+    gap: 25px;
+}
+
+.title {
+    text-align: center;
+    color: #1b3a8a;
+    margin: 40px 20px 0;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border: 1px solid #dfe4ef;
+    border-bottom: 3px solid #1b3a8a;
+    border-radius: 6px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card p {
+    color: #6b7690;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(27, 58, 138, 0.12);
+    border-bottom: 3px solid #f2a33a;
+    color: #1b3a8a;
+}
+
+.footer {
+    background-color: #1b3a8a;
+    color: #c8d3f0;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    .menu li {
+        margin: 12px 10px;
+    }
+
+    .hero {
+        display: block;
         padding: 25px;
-        border: 10px;
     }
 
-    .menu{
-        display:flex;
-        justify-content: center;
-        list-style: none;
-        background:orange;
-
-    }
-    .menu li{
-        margin:15px;
-
+    .hero img {
+        width: 100%;
     }
 
-    .menu a{
-        color:aliceblue;
-        text-decoration: none;
-        font-weight: bold;
-
-    }
-    .menu a:hover{
-        color:crimson;
-    }
-    nav ul li a{
-    font-size: 18px;
-
-    }
-
-
-    .hero{
-
-        display: flex;
-        align-items: center;
-        gap: 20px;
-        padding: 30px;
-    }
-    .hero img{
-        width: 40%;
-    }
-    .hero div{
-        flex: 1
-    }
-    .st{
-        color: orange;
-    }
-    .grid_container{
-        display: grid;
-        grid-template-columns: repeat(3,1fr);
-        padding: 20px;
-        gap: 20px;
-    }
-    .title h2{
-        text-align: center;
-    }
-    .card{
-        background: white;
-        padding: 20px;
-        border: black 1px;
-        border-radius: 10px;
-        box-shadow: 2px 2px 2px;
-        text-align: center;
-    }
-    .title{
-        text-align: center;
-        color:blue;
-        margin: 20px;
-    }
-
-    .card:hover{
-        transform: scaleY(1.05);
-        box-shadow: 5px 5px 10px;
-        color: darkblue;
-        transition: 0.5s;
-
-    }
-    .footer{
-        background-color: rgb(255, 165, 9);
-        color: rgb(51, 0, 255);
-        text-align: center;
-    }
-@media(max-width: 480px
-){
-        .header{
-        background:darkblue;
-        color:cornsilk;
-        text-align: center;
-        padding: 25px;
-        border: 10px;
-    }
-
-    .menu{
-        display:flex;
-        justify-content: center;
-        list-style: none;
-        background:orange;
-
-    }
-    .menu li{
-        margin:15px;
-
-    }
-
-    .menu a{
-        color:aliceblue;
-        text-decoration: none;
-        font-weight: bold;
-
-    }
-    .menu a:hover{
-        color:crimson;
-    }
-    nav ul li a{
-    font-size: 18px;
-
-    }
-
-
-    .hero{
-
-        display: flex;
-        align-items: center;
-        gap: 20px;
-        padding: 30px;
-    }
-    .hero img{
-        width: 40%;
-    }
-    .hero div{
-        flex: 1
-    }
-    .st{
-        color: orange;
-    }
-    .grid_container{
-        display: grid;
-        grid-template-columns: repeat(3,1fr);
-        padding: 20px;
-        gap: 20px;
-    }
-    .title h2{
-        text-align: center;
-    }
-    .card{
-        background: white;
-        padding: 20px;
-        border: black 1px;
-        border-radius: 10px;
-        box-shadow: 2px 2px 2px;
-        text-align: center;
-    }
-    .title{
-        text-align: center;
-        color:blue;
-        margin: 20px;
-    }
-
-    .card:hover{
-        transform: scaleY(1.05);
-        box-shadow: 5px 5px 10px;
-        color: darkblue;
-        transition: 0.5s;
-
-    }
-    .footer{
-        background-color: rgb(255, 165, 9);
-        color: rgb(51, 0, 255);
-        text-align: center;
+    .grid_container {
+        grid-template-columns: 1fr;
     }
 }

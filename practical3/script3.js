@@ -1,4 +1,4 @@
-var bankName = "Secure Bank Ltd.";
+var bankName = "Tijori";
 let branch = "Ahmedabad";
 const IFSC = "0000000001";
 function showScope(){
@@ -39,8 +39,8 @@ function calculateEMI()
     var time = document.getElementById("time").value;
     var mr = rate/(100*12);
     var month = time*12;
-    var emi = (loan*mr * Math.pow(1+mr, month))/(Math.pow(1+mr, month));
-    document.getElementById("output").innerHTML = "EMI: " + emi;
+    var emi = (loan*mr * Math.pow(1+mr, month))/(Math.pow(1+mr, month) - 1);
+    document.getElementById("output").innerHTML = "EMI: " + emi.toFixed(2);
 }
 function checkEligibility()
 {
@@ -58,7 +58,7 @@ function checkEligibility()
 }
 function accountType()
 {
-    let choice = Number(prompt("Enter Account Type: \n1.Savings\n2.Curret\n3.Fixed deposit"));
+    let choice = Number(prompt("Enter Account Type: \n1.Savings\n2.Current\n3.Fixed deposit"));
     console.log(choice)
     switch(choice)
     {
@@ -75,17 +75,21 @@ function accountType()
             document.getElementById("output").innerHTML = "Invalid Choice!!";
 
     }
-    function generateInterestTable()
-    {
-        let loan = document.getElementById("loan").vlaue;
-        let rate = document.getElementById("rate").value;
-        let years = document.getElementById("time").value;
-        let result = "<h3>Interest Table</h3>";
+}
+function generateInterestTable()
+{
+    let loan = document.getElementById("loan").value;
+    let rate = document.getElementById("rate").value;
+    let years = document.getElementById("time").value;
+    let result = "<h3>Interest Table</h3>";
+    result += "<table><tr><th>Year</th><th>Interest</th><th>Total Amount</th></tr>";
 
-        for (let year = 1; year <= years; year++)
-        {
-            let interest = calcualteInterest()
-        }
+    for (let year = 1; year <= years; year++)
+    {
+        let interest = (loan * rate * year)/100;
+        let total = Number(loan) + interest;
+        result += "<tr><td>" + year + "</td><td>" + interest + "</td><td>" + total + "</td></tr>";
     }
-    
+    result += "</table>";
+    document.getElementById("output").innerHTML = result;
 }

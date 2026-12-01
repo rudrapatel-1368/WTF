@@ -1,98 +1,159 @@
 /* General */
 body {
-    
-    background-color: black;
-    margin: 20px;
+    background-color: #f2f5f0;
+    color: #26332a;
+    margin: 30px 12%;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    
+    line-height: 1.6;
 }
+
+hr {
+    border: none;
+    margin: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
 /* Header */
 header {
-    background-color: black;
+    background-color: #1f4d2b;
     color: white;
     text-align: center;
-    padding: 20px;
+    padding: 30px 20px;
 }
+
+header h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 44px;
+    margin: 10px 0 0;
+}
+
+header p {
+    color: #cfe0c8;
+    margin: 0;
+}
+
 /* Navigation */
 nav {
-    background-color: tan;
+    background-color: #2a6339;
+    color: #6f9a78;
     text-align: center;
-    padding: 10px;
+    padding: 12px;
 }
 
 nav a {
     text-decoration: none;
-    color: black;
+    color: white;
     margin: 10px;
     font-weight: bold;
 }
 
+nav a:hover {
+    color: #e3a72f;
+}
+
 /* Sections */
 section {
-    background-color: rgb(205, 202, 202);
+    background-color: white;
     margin-top: 25px;
-    padding: 15px;
-    border: 5px solid black;
+    padding: 20px 30px;
+    border: 1px solid #dbe4d6;
+}
+
+section:hover {
+    border: 1px solid #9fb99a;
+}
+
+section h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #1f4d2b;
 }
 
 /* Aside */
 aside {
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-    font-size: 24px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 20px;
     text-align: center;
-    color: lightgreen;
-    background-color: rgba(139, 0, 0, 0.527);
-    margin-top: 15px;
-    padding: 10px;
-    border: 4px dotted darkred;
+    color: #5a3d00;
+    background-color: #fbedc9;
+    margin-top: 25px;
+    padding: 15px;
+    border: 2px dashed #e3a72f;
+}
+
+aside:hover {
+    background-color: #f8e3ad;
 }
 
 /* Table */
 table {
-    
-    background-color: tan;
+    background-color: white;
     width: 80%;
     border-collapse: collapse;
 }
 
 table, th, td {
-    border: 3px solid black;
+    border: 1px solid #dbe4d6;
 }
 
 th, td {
-    padding: 5px;
+    padding: 10px;
     text-align: center;
+}
 
+th {
+    background-color: #1f4d2b;
+    color: white;
+}
+
+td:hover {
+    background-color: #f2f5f0;
 }
 
 /* Form */
-
 input, textarea {
     width: 50%;
-    padding: 5px;
+    padding: 8px;
     margin-top: 5px;
     margin-bottom: 10px;
+    border: 1px solid #b9c9b3;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 input[type="submit"] {
-    width: 100px;
-    background-color: tan;
+    width: 120px;
+    background-color: #1f4d2b;
     color: white;
-    border: 2px inset black;
-    padding: 8px;
+    border: 1px solid #1f4d2b;
+    padding: 10px;
     font-weight: bold;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #e3a72f;
+    border: 1px solid #e3a72f;
+    color: #1f4d2b;
 }
 
 /* Footer */
 footer {
-    background-color: tan;
-    color: white;
+    background-color: #1f4d2b;
+    color: #cfe0c8;
     text-align: center;
-    padding: 10px;
-    margin-top: 15px;
+    padding: 15px;
+    margin-top: 25px;
 }
-footer a{
+
+footer a {
     text-decoration: none;
     color: white;
     font-weight: bold;
+}
+
+footer a:hover {
+    color: #e3a72f;
 }
